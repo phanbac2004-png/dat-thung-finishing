@@ -1,0 +1,9 @@
+node_modules
+dist
+.data
+.env
+.env.local
+*.log
+start-web.bat
+start-web.ps1
+HUONG_DAN_CAI_DAT.txt

@@ -1,0 +1,41 @@
+﻿HỆ THỐNG ĐẶT THÙNG FINISHING - HƯỚNG DẪN CÀI ĐẶT TRÊN MÁY MỚI
+================================================================
+
+BƯỚC 1 - Cài Node.js (chỉ làm 1 lần)
+  - Vào https://nodejs.org, tải bản "LTS", cài đặt (bấm Next đến hết).
+  - Không cần cài SQL Server hay phần mềm nào khác.
+
+BƯỚC 2 - Giải nén
+  - Giải nén file .zip ra ổ đĩa bất kỳ, ví dụ: D:\Web carton
+  - Không đặt trong thư mục tạm hoặc thư mục đồng bộ OneDrive.
+
+BƯỚC 3 - Chạy web
+  - Bấm đúp file  start-web.bat
+  - LẦN ĐẦU TIÊN máy cần có Internet, chờ 1-3 phút để tự cài thư viện.
+    Những lần sau chạy ngay.
+  - Trình duyệt sẽ tự mở trang web. Cửa sổ màu đen hiện địa chỉ cho điện thoại
+    (dạng http://192.168.x.x:5191).
+
+BƯỚC 4 - Đăng nhập
+  - Tài khoản Admin: xem dòng ADMIN_USERNAME / ADMIN_PASSWORD trong file .env
+    (mở bằng Notepad). Dữ liệu cũ đã được chuyển kèm nên mật khẩu giữ nguyên
+    như trên máy cũ.
+
+TẮT WEB
+  - Đóng cửa sổ có tên "Dat thung Finishing".
+
+ĐIỆN THOẠI KHÔNG VÀO ĐƯỢC?
+  - Điện thoại phải dùng CÙNG mạng Wi-Fi với máy chạy web.
+  - Lần đầu chạy, nếu Windows hỏi cho phép "Node.js" truy cập mạng, chọn Allow
+    (cho cả mạng Private và Public nếu có hỏi).
+
+DỮ LIỆU VÀ SAO LƯU
+  - Toàn bộ dữ liệu (tài khoản, Plan, yêu cầu đặt thùng) nằm trong thư mục .data
+  - Sao lưu: TẮT WEB trước, rồi copy thư mục .data đi nơi khác.
+  - KHÔNG xóa thư mục .data, nếu xóa sẽ mất hết dữ liệu.
+  - Muốn chuyển sang máy khác lần nữa: tắt web, nén cả thư mục này (có thể bỏ
+    thư mục node_modules và dist cho nhẹ) rồi làm lại từ Bước 1.
+
+BẢO MẬT
+  - File .env chứa mật khẩu Admin và khóa bí mật của hệ thống. Không gửi file
+    .zip này cho người ngoài.
